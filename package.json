@@ -1,0 +1,31 @@
+{
+  "name": "api-blame",
+  "version": "0.1.0",
+  "description": "CLI tool that traces TypeScript/JavaScript exported symbols to their consumer callsites, commits, and authors",
+  "bin": {
+    "api-blame": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "vitest",
+    "lint": "eslint",
+    "dev": "ts-node"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "ora": "^8.1.1",
+    "simple-git": "^3.27.0",
+    "ts-morph": "^23.0.0",
+    "typescript": "^5.6.3",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.8.0",
+    "@typescript-eslint/eslint-plugin": "^8.12.2",
+    "@typescript-eslint/parser": "^8.12.2",
+    "eslint": "^9.13.0",
+    "ts-node": "^10.9.2",
+    "vitest": "^2.1.4"
+  }
+}
